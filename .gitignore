@@ -1,0 +1,11 @@
+*.o
+*.out
+__pycache__/
+.vscode/
+.DS_Store
+/assignment-01/problem-2/matrix_multiply
+/assignment-01/problem-3/word_count
+/assignment-02/problem2/problem2
+/assignment-02/problem3/problem3
+/assignment-02/problem4/problem4
+/assignment-03/problem2/gen_traces
